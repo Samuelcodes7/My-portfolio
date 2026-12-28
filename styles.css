@@ -90,6 +90,21 @@ main,footer{position:relative;z-index:10}
 .card h3{font-size:1.125rem;font-weight:500;color:var(--n100);transition:color .2s}
 .card:hover h3{color:var(--neon-lime)}
 .card p{font-size:.875rem;color:var(--n400);margin-top:.25rem;line-height:1.4}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  cursor: pointer;
+  position: relative;
+  z-index: 20;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
 
 /* web dev */
 .webdev{padding:6rem 0;border-top:1px solid #171717;background:rgba(10,10,10,.4);backdrop-filter:blur(4px)}
@@ -127,3 +142,34 @@ footer{padding:3rem 0;border-top:1px solid #0a0a0a}
 .socials{display:flex;gap:1.5rem}
 .socials a{font-family:"JetBrains Mono",monospace;font-size:.75rem;text-transform:uppercase;color:var(--n400);transition:color .2s}
 .socials a:hover{color:var(--neon-lime)}
+
+
+/* Clickable project cards */
+
+a.card,
+a.video-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  position: relative;
+  z-index: 20;
+}
+
+a.card {
+  transition: transform 0.3s ease;
+}
+
+a.card:hover {
+  transform: translateY(-5px);
+}
+
+a.video-card {
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+a.video-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--neon-cyan);
+}
